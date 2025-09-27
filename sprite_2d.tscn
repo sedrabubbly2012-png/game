@@ -1,0 +1,19 @@
+[gd_scene load_steps=5 format=3 uid="uid://c5488imiitt2t"]
+
+[ext_resource type="Texture2D" uid="uid://mokto6it8k21" path="res://crab.png" id="1_f7cmv"]
+[ext_resource type="Script" uid="uid://c4o0sqnc1oig7" path="res://sprite_2d.gd" id="2_lt4yx"]
+[ext_resource type="Script" uid="uid://dw305uqrqbygm" path="res://player.gd" id="3_i1wwn"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_51p13"]
+radius = 201.55606
+height = 403.11212
+
+[node name="Sprite2D" type="Sprite2D"]
+scale = Vector2(-80.606705, 96.9481)
+texture = ExtResource("1_f7cmv")
+script = ExtResource("2_lt4yx")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(1.1858972, 2.7692251)
+shape = SubResource("CapsuleShape2D_51p13")
+script = ExtResource("3_i1wwn")

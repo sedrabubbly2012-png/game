@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://dyovvhatmbjv5"]
+
+[ext_resource type="Texture2D" uid="uid://c5y2sn04fllc8" path="res://IMG-20250927-WA0192.jpg" id="1_f3sb7"]
+[ext_resource type="Texture2D" uid="uid://mokto6it8k21" path="res://crab.png" id="1_fj7yv"]
+
+[node name="World" type="Node2D"]
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+z_index = 999
+position = Vector2(1616, 773)
+rotation = 3.1415927
+scale = Vector2(1, -1.166)
+texture = ExtResource("1_fj7yv")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(1604, 781.00006)
+scale = Vector2(3.5833335, 3.8296301)
+texture = ExtResource("1_f3sb7")
