@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3 uid="uid://c3nef0y6e8y11"]
+
+[ext_resource type="Texture2D" uid="uid://mokto6it8k21" path="res://crab.png" id="1_f50pn"]
+[ext_resource type="Script" uid="uid://wpq2pemx0un5" path="res://Player.gd" id="1_ij6vw"]
+
+[node name="CharacterBody2D" type="CharacterBody2D"]
+script = ExtResource("1_ij6vw")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(-0.029814223, 0.03494899)
+texture = ExtResource("1_f50pn")
